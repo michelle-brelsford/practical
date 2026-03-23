@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width", initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>PIZZA by the SLICE</title>
+</head>
+
+<body>
+	<header class="logo">
+	<str>🍕PIZZA by the SLICE</str>
+	</header>
+
+	<section>
+		<div>
+			<h2>Personal Details</h2>
+		</div>
+	</section>
+
+	<form class="container" action="#" method="POST">
+
+		<div class="form-section">
+
+		<! --- added xuz why not xd basta deets na ini ng sa container,, uhhh,,, buttonsssss --- >
+		<section>
+				<div>
+					<label for="fullname">Full name:</label>
+					<input type="text" id="full-name" name="fullname" placeholder="Enter your full name here" required>
+				</div>
+
+				<div>
+					<label for="email">Email:</label>
+					<input type="email" id="email" name="email" placeholder="Enter your email here" required>
+				</div>
+
+				<div>
+					<label for="number">Phone Number:</label>
+					<input type="tel" id="phone" name="phone" pattern="[0,9]{7,11}" placeholder="Enter your phone number here" required>
+				</div>
+
+				<div>
+					<label for="age">Age:</label>
+					<input type="number" id="age" name="age" min="13" max="99" placeholder="Enter your age here" required>
+				</div>
+		</section>
+
+		<section>
+				<! --- toppings dito iirc?nvm pizza size </3 --- >
+
+				<div>
+					<h3>Build Your Pizza</h3>
+				</div>
+
+				<label>Select Your Pizza Size:</label>
+				<div class="radio">
+					<label><input type="radio" id="small" name="pizza-size" value="small">Small</label>
+					<label><input type="radio" id="medium" name="pizza-size" value="medium" checked>Medium</label>
+					<label><input type="radio" id="large" name="pizza-size" value="large">Large</label>
+					<label><input type="radio" id="extra-large" name="pizza-size" value="extra large">Extra Large</label>
+				</div>
+	
+				<div class="dropdown">
+					<label for="crust">Select Crust Type:</label>
+					<select id="crust" name="crust">
+						<option value="" disabled selected>--- Choose a Crust ---</option>
+						<option value="thin">Thin</option>
+						<option value="thick">Thick</option>
+						<option value="stuffed">Stuffed</option>
+						<option value="gluten-free">Gluten-Free</option>
+					</select>
+				</div>
+
+				<div class="dropdown2">
+					<label for="sauce">Select a Sauce:</label>
+					<select id="sauce" name="sauce">
+					<option value="" disabled selected>--- Choose a Sauce ---</option>
+					<optgroup label="Classic">
+						<option value="tomato">Tomato</option>
+						<option value="garlic-white">Garlic-White</option>
+					</optgroup>
+					<optgroup label="Special">
+						<option value="pesto">Pesto</option>
+						<option value="barbeque">Barbeque</option>
+					</optgroup>
+					</select>
+				</div>
+				
+				<div class="checkbox"
+					<label for="toppings">Select Toppings:</label>
+					<label><input type="checkbox" id="cheese" name="topping" checked disabled>Cheese</label>
+					<label><input type="checkbox" id="onion" name="topping">Onion</label>
+					<label><input type="checkbox" id="bacon" name="topping">Bacon</label>
+					<label><input type="checkbox" id="pepperoni" name="topping">Pepperoni</label>
+					<label><input type="checkbox" id="bellpepper" name="topping">Bell Pepper</label>
+					<label title="Warning: Pineapple on Pizza is controversial!"><input type="checkbox" id="pineapple" name="topping" checked>Pineapple</label>
+					<label><input type="checkbox" id="olives" name="topping">Olive</label>
+
+
+		</section>
+	<button type="submit">Place My Order</button>
+	<button type="reset">Start Over</button>
+</body>
+</html>
